@@ -1,0 +1,447 @@
+/* =========================
+   PORT ALERT STYLE
+========================= */
+
+:root{
+
+    --azul:#001f4d;
+    --azul-claro:#0f4c81;
+
+    --vermelho:#d62828;
+
+    --cinza:#f4f4f4;
+    --cinza2:#e5e5e5;
+
+    --verde:#2e7d32;
+
+    --branco:#ffffff;
+
+    --sombra:0 4px 15px rgba(0,0,0,0.15);
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+
+    background:var(--cinza);
+
+    min-height:100vh;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.header{
+
+    width:100%;
+
+    background:var(--azul);
+
+    padding:15px 20px;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+
+    box-shadow:var(--sombra);
+}
+
+.logo-header{
+
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.logo-header img{
+
+    width:65px;
+    height:65px;
+
+    object-fit:contain;
+}
+
+.logo-header h2{
+
+    color:white;
+
+    font-size:26px;
+}
+
+/* =========================
+   CONTAINER
+========================= */
+
+.container{
+
+    width:100%;
+    max-width:950px;
+
+    margin:auto;
+
+    padding:20px;
+}
+
+/* =========================
+   CARD
+========================= */
+
+.card{
+
+    background:var(--branco);
+
+    padding:25px;
+
+    border-radius:18px;
+
+    margin-top:20px;
+
+    box-shadow:var(--sombra);
+}
+
+/* =========================
+   LOGIN
+========================= */
+
+.login-card{
+
+    max-width:450px;
+
+    margin:40px auto;
+}
+
+.logo-central{
+
+    width:220px;
+
+    display:block;
+
+    margin:auto;
+}
+
+/* =========================
+   TEXTOS
+========================= */
+
+h1,
+h2,
+h3{
+
+    color:var(--azul);
+
+    margin-bottom:15px;
+}
+
+p{
+
+    margin-top:10px;
+
+    line-height:24px;
+}
+
+/* =========================
+   INPUTS
+========================= */
+
+input,
+textarea,
+select{
+
+    width:100%;
+
+    padding:14px;
+
+    margin-top:12px;
+
+    border:2px solid var(--cinza2);
+
+    border-radius:12px;
+
+    font-size:16px;
+
+    outline:none;
+
+    transition:0.2s;
+}
+
+input:focus,
+textarea:focus,
+select:focus{
+
+    border-color:var(--azul-claro);
+}
+
+textarea{
+
+    min-height:120px;
+
+    resize:none;
+}
+
+/* =========================
+   BOTÕES
+========================= */
+
+button{
+
+    width:100%;
+
+    border:none;
+
+    padding:14px;
+
+    border-radius:12px;
+
+    margin-top:12px;
+
+    font-size:16px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:0.2s;
+
+    color:white;
+}
+
+button:hover{
+
+    transform:scale(1.01);
+
+    opacity:0.95;
+}
+
+/* =========================
+   BOTÕES CORES
+========================= */
+
+.btn-primary{
+
+    background:var(--azul);
+}
+
+.btn-danger{
+
+    background:var(--vermelho);
+}
+
+.btn-success{
+
+    background:var(--verde);
+}
+
+.btn-warning{
+
+    background:#f59e0b;
+}
+
+.btn-secondary{
+
+    background:#555;
+}
+
+/* =========================
+   LINKS
+========================= */
+
+a{
+
+    display:block;
+
+    margin-top:18px;
+
+    text-align:center;
+
+    text-decoration:none;
+
+    font-weight:bold;
+
+    color:var(--azul);
+}
+
+a:hover{
+
+    text-decoration:underline;
+}
+
+/* =========================
+   FOTO
+========================= */
+
+.foto{
+
+    width:100%;
+
+    margin-top:15px;
+
+    border-radius:15px;
+
+    border:3px solid var(--cinza2);
+
+    max-height:400px;
+
+    object-fit:cover;
+}
+
+/* =========================
+   LOCALIZAÇÃO
+========================= */
+
+#local{
+
+    margin-top:12px;
+
+    background:#eef4ff;
+
+    border-left:5px solid var(--azul);
+
+    padding:14px;
+
+    border-radius:10px;
+
+    line-height:24px;
+}
+
+/* =========================
+   STATUS
+========================= */
+
+.status{
+
+    padding:8px 14px;
+
+    border-radius:8px;
+
+    color:white;
+
+    font-size:14px;
+
+    font-weight:bold;
+
+    display:inline-block;
+
+    margin-top:12px;
+}
+
+.pendente{
+
+    background:#f59e0b;
+}
+
+.andamento{
+
+    background:#2563eb;
+}
+
+.concluido{
+
+    background:#16a34a;
+}
+
+/* =========================
+   ADMIN AÇÕES
+========================= */
+
+.acoes{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:10px;
+
+    margin-top:18px;
+}
+
+.acoes button{
+
+    flex:1;
+}
+
+/* =========================
+   RESULTADO LOGIN
+========================= */
+
+#result{
+
+    color:red;
+
+    text-align:center;
+
+    margin-top:15px;
+
+    font-weight:bold;
+}
+
+/* =========================
+   FILTROS
+========================= */
+
+.filtros{
+
+    display:flex;
+
+    gap:10px;
+
+    flex-wrap:wrap;
+
+    margin-top:15px;
+}
+
+.filtros button{
+
+    flex:1;
+}
+
+/* =========================
+   RESPONSIVO
+========================= */
+
+@media(max-width:700px){
+
+    .header{
+
+        flex-direction:column;
+
+        gap:15px;
+
+        text-align:center;
+    }
+
+    .logo-header{
+
+        flex-direction:column;
+    }
+
+    .acoes{
+
+        flex-direction:column;
+    }
+
+    .filtros{
+
+        flex-direction:column;
+    }
+
+    .container{
+
+        padding:15px;
+    }
+
+    .card{
+
+        padding:20px;
+    }
+
+    .logo-central{
+
+        width:180px;
+    }
+}

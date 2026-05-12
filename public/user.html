@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta
+name="viewport"
+content="width=device-width, initial-scale=1.0"
+>
+
+<title>Usuário</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<header class="header">
+
+    <div class="logo-header">
+
+        <img src="img/logo1.png">
+
+        <h2>Novo Reporte</h2>
+
+    </div>
+
+    <button
+    class="btn-danger"
+    onclick="deslogar()"
+    >
+        Sair
+    </button>
+
+</header>
+
+<div class="container">
+
+    <div class="card">
+
+        <h3>Informar Problema</h3>
+
+        <select id="tipo">
+
+            <option value="">
+                Selecione o problema
+            </option>
+
+            <option value="Buraco">
+                Buraco
+            </option>
+
+            <option value="Iluminação">
+                Iluminação
+            </option>
+
+            <option value="Vazamento">
+                Vazamento
+            </option>
+
+            <option value="Lixo">
+                Lixo
+            </option>
+
+            <option value="Esgoto">
+                Esgoto
+            </option>
+
+            <option value="Outro">
+                Outro
+            </option>
+
+        </select>
+
+        <textarea
+        id="descricao"
+        placeholder="Descreva o problema..."
+        ></textarea>
+
+        <input
+        type="file"
+        id="imagem"
+        accept="image/*"
+        capture="environment"
+        >
+
+        <button
+        class="btn-warning"
+        onclick="pegarLocalizacao()"
+        >
+            Capturar Localização
+        </button>
+
+        <div id="local"></div>
+
+        <button
+        class="btn-primary"
+        onclick="enviar()"
+        >
+            Enviar Reporte
+        </button>
+
+    </div>
+
+</div>
+
+<script src="/js/user.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta
+name="viewport"
+content="width=device-width, initial-scale=1.0"
+>
+
+<title>Painel Administrativo</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<header class="header">
+
+    <div class="logo-header">
+
+        <img src="img/logo1.png">
+
+        <h2>Painel Administrativo</h2>
+
+    </div>
+
+    <button
+    class="btn-danger"
+    onclick="deslogar()"
+    >
+        Sair
+    </button>
+
+</header>
+
+<div class="container">
+
+    <div class="card">
+
+        <h3>Solicitações Recebidas</h3>
+
+        <div class="filtros">
+
+            <button
+            class="btn-secondary"
+            onclick="filtrar('todos')"
+            >
+                Todos
+            </button>
+
+            <button
+            class="btn-warning"
+            onclick="filtrar('pendente')"
+            >
+                Pendentes
+            </button>
+
+            <button
+            class="btn-primary"
+            onclick="filtrar('em andamento')"
+            >
+                Em andamento
+            </button>
+
+            <button
+            class="btn-success"
+            onclick="filtrar('concluído')"
+            >
+                Concluídos
+            </button>
+
+        </div>
+
+    </div>
+
+    <div id="painel"></div>
+
+</div>
+
+<script src="/js/admin.js"></script>
+
+</body>
+</html>
